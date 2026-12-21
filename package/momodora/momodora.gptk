@@ -1,0 +1,41 @@
+[config]
+deadzone_triggers = 3000
+
+[controls]
+# gptokeyb nombra por posicion: a=sur (etiqueta B), b=este (A),
+# x=oeste (Y), y=norte (X). Esquema de mando del propio juego
+# (foto de Smok, misma v2.8 sin subir version): A=salto,
+# B=esquivar, X=ataque, Y=objeto, LB=cambiar objeto,
+# RB=ataque a distancia.
+# Teclas del juego: A=saltar, S=atacar, D=arco, W=objeto, Q=rodar,
+# E=cambiar objeto, Tab=mapa (mantener: minimapa mientras se pulsa),
+# Shift=menu/pausa. Desde la v1.01c el menu por defecto es Shift,
+# no Enter (Enter era el antiguo): por eso Start no abria en v2.6.
+# Select es el hotkey de gptokeyb: el mapa fiable manteniendo es
+# L2 o R3 (Tab sin hotkey de por medio).
+exclusive = false
+back = tab
+start = leftshift
+guide = leftshift
+a = q
+b = a
+x = w
+y = s
+l1 = e
+l2 = tab
+l3 = leftshift
+r1 = d
+r2 = q
+r3 = tab
+up = up
+down = down
+left = left
+right = right
+left_analog_up = up
+left_analog_down = down
+left_analog_left = left
+left_analog_right = right
+right_analog_up = ""
+right_analog_down = ""
+right_analog_left = ""
+right_analog_right = ""

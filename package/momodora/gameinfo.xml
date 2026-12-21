@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Momodora.sh</path>
+    <name>Momodora: Reverie Under the Moonlight</name>
+    <desc>Metroidvania de Bombservice (2016): Kaho, sacerdotisa de Lun, cruza una tierra maldita. Pixel art, jefes y exploración no lineal. v2.8 BYOF box86, calidad baja por defecto: necesitas tu copia de Steam del depot Linux 428552 (assets/game.unx en ports/momodora/gamedata/). Español del juego.</desc>
+    <releasedate>20160304T000000</releasedate>
+    <developer>Bombservice</developer>
+    <publisher>PLAYISM</publisher>
+    <genre>Platformer</genre>
+    <players>1</players>
+    <image>./momodora/cover.png</image>
+  </game>
+</gameList>

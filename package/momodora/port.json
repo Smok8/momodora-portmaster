@@ -1,0 +1,42 @@
+{
+    "version": 4,
+    "name": "momodora-v2.8.zip",
+    "items": [
+        "Momodora.sh",
+        "momodora"
+    ],
+    "items_opt": null,
+    "attr": {
+        "title": "Momodora: Reverie Under the Moonlight",
+        "porter": [
+            "Smok"
+        ],
+        "desc": "Metroidvania de Bombservice (2016): Kaho, sacerdotisa de Lun, cruza una tierra maldita. Pixel art, jefes y exploracion no lineal. v2.8 BYOF box86: necesitas tu copia de Steam (depot Linux 428552). Calidad grafica baja y zoom entero segun panel por defecto. Espanol del juego.",
+        "inst": "Copia TODO el contenido de tu copia de Steam del depot Linux 428552 en ports/momodora/gamedata/ (debe quedar gamedata/MomodoraRUtM y gamedata/assets/game.unx). Requiere runtime WestonPack (se descarga solo con red).",
+        "inst_md": null,
+        "genres": [
+            "action",
+            "adventure",
+            "platformer"
+        ],
+        "image": {
+            "covers": [
+                "cover.png"
+            ],
+            "screenshot": "screenshot.png",
+            "thumbnail": null,
+            "video": null
+        },
+        "rtr": false,
+        "exp": false,
+        "runtime": [
+            "weston_pkg_0.2.squashfs"
+        ],
+        "reqs": [
+            "armhf"
+        ],
+        "arch": [
+            "armhf"
+        ]
+    }
+}
