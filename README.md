@@ -4,11 +4,13 @@
 
 Metroidvania de Bombservice (2016): Kaho, sacerdotisa de Lun, cruza una tierra maldita a golpe de hoja de arce y arco en busca de una audiencia con la Reina. Pixel art precioso, jefes duros pero justos, mapa que se abre poco a poco y una banda sonora que se te queda dentro. Port no oficial **v2.8 BYOF** para consolas con PortMaster (Knulli / ROCKNIX): **el zip no trae el juego**, necesitas tu copia de Steam.
 
-## 🖼️ Captura
+## 🖼️ Capturas en partida
 
-|  |
-| :---: |
-| <a href="screenshots/screenshot-1.png"><img src="screenshots/screenshot-1.png" width="420" alt="Momodora en partida"></a><br>En partida |
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="screenshots/screenshot-1.png"><img src="screenshots/screenshot-1.png" width="260" alt="Kaho ante la catedral bajo la luna roja"></a><br>La catedral | <a href="screenshots/screenshot-2.png"><img src="screenshots/screenshot-2.png" width="260" alt="Kaho junto a la campana del bosque"></a><br>La campana | <a href="screenshots/screenshot-3.png"><img src="screenshots/screenshot-3.png" width="260" alt="Exploración en el bosque azul"></a><br>El bosque |
+
+Capturas del juego vía la comunidad de Steam; la portada de arriba es el artwork oficial.
 
 ## ✨ Qué trae
 
