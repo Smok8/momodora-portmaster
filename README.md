@@ -8,9 +8,9 @@ Metroidvania de Bombservice (2016): Kaho, sacerdotisa de Lun, cruza una tierra m
 
 |  |  |  |
 | :---: | :---: | :---: |
-| <a href="screenshots/screenshot-1.png"><img src="screenshots/screenshot-1.png" width="260" alt="Kaho ante la catedral bajo la luna roja"></a><br>La catedral | <a href="screenshots/screenshot-2.png"><img src="screenshots/screenshot-2.png" width="260" alt="Kaho junto a la campana del bosque"></a><br>La campana | <a href="screenshots/screenshot-3.png"><img src="screenshots/screenshot-3.png" width="260" alt="Exploración en el bosque azul"></a><br>El bosque |
+| <a href="screenshots/screenshot-1.png"><img src="screenshots/screenshot-1.png" width="260" alt="Kaho en un puente del bosque inicial"></a><br>El bosque inicial | <a href="screenshots/screenshot-2.png"><img src="screenshots/screenshot-2.png" width="260" alt="Kaho junto a la campana del bosque"></a><br>La campana | <a href="screenshots/screenshot-3.png"><img src="screenshots/screenshot-3.png" width="260" alt="Exploración en el bosque azul"></a><br>El bosque azul |
 
-Capturas del juego vía la comunidad de Steam; la portada de arriba es el artwork oficial.
+Capturas del juego; la portada de arriba es el artwork oficial.
 
 ## ✨ Qué trae
 
