@@ -12,7 +12,7 @@
 
 ## Hashes
 
-- Completo `momodora-v2.8.zip` SHA-256: `1d1e180748d52731d9e7abc537fc67dbd7eac16036fee0b58bca9df22f83e87b`
+- Completo `momodora-v2.8.zip` SHA-256: `e5b845fcdeac1abbb22fcd17e4bf83fab3d7338dbbadf9c642c680ab4903b9bb`
 - Parche v2.7→v2.8 SHA-256: `ebb92d45a20cb1ce044dafe64a3912c65a84e71919ae28b39e33197b6eff6dcd`
 
 ## Qué no va en el repo
